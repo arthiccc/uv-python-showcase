@@ -1,0 +1,15 @@
+[project]
+name = "uv-data-science-example"
+version = "0.1.0"
+description = "Example data science project managed with UV"
+requires-python = ">=3.10"
+
+dependencies = [
+    "pandas>=2.0.0",
+    "matplotlib>=3.7.0",
+    "seaborn>=0.12.0",
+    "rich>=13.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0.0", "ipython>=8.0.0"]

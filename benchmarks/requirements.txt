@@ -1,0 +1,7 @@
+# Standard packages for benchmark testing
+requests
+click
+rich
+flask
+fastapi
+django
